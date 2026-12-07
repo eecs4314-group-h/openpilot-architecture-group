@@ -8,6 +8,7 @@ Group H's EECS 4314 website presents our university coursework on openpilot's so
 - [Assignment 3 presentation](assignment-3-presentation.html) and [report](assignment-3-report.html): discrepancy analysis between A1 and A2, including rationales and mitigation proposals.
 - [Final Assignment 1 report](reports/Assignment1_GroupH_report.pdf)
 - [Final Assignment 2 report](reports/Assignment2_GroupH_Report.pdf)
+- [Final Assignment 3 report](reports/Assignment3_GroupH_Report.pdf)
 
 Team: Setayesh Chegini, Spence Hashemi, Mehdi Jafarian, David Odidi and Dan Logvinovsky.
 

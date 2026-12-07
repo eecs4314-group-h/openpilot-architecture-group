@@ -17,5 +17,7 @@
 
 - Preserve existing academic material, diagrams, team responsibilities and finalized deliverables when making requested changes.
 - Keep both Assignment 2 homepage cards marked Completed with full progress bars after scripts run.
+- Assignment 3 is finished, confirmed by the user on 2026-12-07. Keep both its Presentation and Report cards, saved task records and workspaces Completed with full progress bars, using the same design as Assignments 1 and 2. Keep the final `reports/Assignment3_GroupH_Report.pdf` viewable and downloadable from `assignment-3-report.html`.
+- A website update is complete only after deployment and live verification. If publishing is blocked, lead with the fact that the live website is unchanged; do not describe a local preparation as a completed website update.
 - Keep the finalized 15-page `reports/Assignment2_GroupH_Report.pdf` directly viewable and downloadable from the existing `assignment-2-report.html`. Do not substitute an older PDF, create a separate report page or redirect visitors.
 - Review all affected public pages and documents before publishing; verify the deployed GitHub Pages site, assignment links and PDF actions. Keep maintenance records outside the published site.
